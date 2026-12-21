@@ -1,3 +1,9 @@
+k2hftfuse (1.0.52) unstable; urgency=low
+
+  * Changed support OSes and CI configuration - #82
+
+ -- Takeshi Nakatani <ggtakec@gmail.com>  Mon, 21 Dec 2026 18:05:43 +0900
+
 k2hftfuse (1.0.51) unstable; urgency=low
 
   * Strengthened variable checks and fixed bugs - #80
